@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+}
+
+body {
+  @apply bg-mist text-slate-900 antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.dark body {
+  color-scheme: dark;
+}
+
+.glass {
+  backdrop-filter: blur(20px);
+  background: linear-gradient(135deg, rgba(255,255,255,0.72), rgba(255,255,255,0.32));
+}
+
+.glass-dark {
+  backdrop-filter: blur(20px);
+  background: linear-gradient(135deg, rgba(15,23,42,0.82), rgba(15,23,42,0.48));
+}

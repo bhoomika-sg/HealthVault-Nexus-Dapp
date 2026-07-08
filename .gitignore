@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+artifacts/
+cache/
+typechain-types/
+.env
+.DS_Store
+backend/uploads/
+logs/
